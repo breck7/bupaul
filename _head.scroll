@@ -1,6 +1,6 @@
 importOnly
 baseUrl https://bupaul.breck.lol/
-openGraphImage paul-hedcut.png
+openGraphImage og.png
 blog.parsers
 editBaseUrl https://github.com/breck7/bupaul/blob/main/
 bu.scroll
