@@ -3,7 +3,7 @@ description boo paul graham.  made by @breckyunits
 permalink index.html
 canonicalUrl https://paulgraham.com/
 baseUrl https://bupaul.breck.lol/
-openGraphImage paul-hedcut.png
+openGraphImage og.png
 buildHtml
 _head.scroll
 
